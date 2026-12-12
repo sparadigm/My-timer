@@ -14,5 +14,8 @@ python/tkinterでの勉強用タイマー
 - Visualization: matplotlib (外部ライブラリ)
 
 ## 3.使い方
+[uv](https://docs.astral.sh/uv/) を使用して実行します。
+
 ```bash
-python main.py
+uv run main.py
+```
